@@ -32,19 +32,21 @@ Here's what this kit covers, what you'll need to get started and what we will be
 	Power Supply: 19V DC, 40W external adapter
 	```
 - 5-port 1gig unmanaged (dumb) switch
-- Three custom length Cat5e Ethernet Cables 
-- 3D Printed Frame that uses **M3**
+- Three custom length Cat5e Ethernet cables
+- One long cat6 Ethernet cable
+- 3D Printed Frame/Minirack that uses **M3**
 - USB to case fan adapter 
 - 140 mm Case fan
 - USB to SSD Adapter 
 - 500GB 2.5 Crucial SSD 
-
+- Power Strip
+- M3 Allen Wrench
+  
 ### User Hardware Requirements 
 - Home Internet (ISP router) 
 - A personal computer that will act as your workstation
-- An extra monitor (HDMI or DP)
+- An extra monitor (HDMI or DP) and cable
 - Flash Drive(s)
-- A M3 driver/screwdriver/tool
 
 ### Setting Expectations 
 The provided computers (Zbox) is quite old and does not have high computing capabilities compared to any computer made in the past 5 years. However, you will find out that these devices will be capable of hosting several services concurrently which should inform you that the hardware computing requirements needed to run a modest homelab isn't that high. At times, **these devices can be slow so be patient** despite the light load that we will mostly do. 
