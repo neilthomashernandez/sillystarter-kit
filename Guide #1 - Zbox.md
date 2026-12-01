@@ -224,7 +224,16 @@ sudo reboot
 ## VI. Docker Install (5 mins)
 Docker is a platform that deploys applications inside lightweight, portable software packages called containers. Docker is the easiest way that I find these days to host services and tools. Documentation is widely available and most services now provide Docker Install instructions. 
 
-### Installation
+### Oneshot script
+You can install it this convenient script by docker itself:
+```
+curl -fsSL https://get.docker.com -o get-docker.sh
+sudo sh get-docker.sh
+```
+
+### Manual Installation
+If you want to install it manually to get more hands on experience, follow the instructions below: 
+
 Add Docker's official GPG key:
 ```sh
 sudo apt-get install ca-certificates curl
