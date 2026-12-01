@@ -1156,7 +1156,7 @@ Install the NFS Client Tools
 ```sh
 sudo apt install nfs-common -y
 ```
-Create a directory for the mount  
+Create a directory for the mount. **Use a different name for the directory than what was used in the SMB section** 
 ```sh
 sudo mkdir /mnt/CHANGEME
 ```
